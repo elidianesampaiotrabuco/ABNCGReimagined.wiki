@@ -1,0 +1,20 @@
+1. Download the mod via this link: https://github.com/elidianesampaiotrabuco/ABNCGReimagined/releases/latest/download/asterisk2024.abncgr.geode
+2. Place it into the Geode mods folder.
+3. Don't start the game, follow this _**IMPORTANT**_ step.
+4. Download all of the required mods manually (click on the links):
+* https://github.com/MathieuAR-GDPSFH/Gauntlets-Position-Fix/releases/latest/download/jecket.gauntlets_position_fix.geode
+* https://github.com/Alphalaneous/HappyTextures/releases/latest/download/alphalaneous.happy_textures.geode
+* https://raw.githubusercontent.com/user95401/GemetryTrash/main/data/mods/geode.texture-loader.geode
+* https://github.com/geode-sdk/NodeIDs/releases/latest/download/geode.node-ids.geode
+* https://github.com/geode-sdk/CustomKeybinds/releases/latest/download/geode.custom-keybinds.geode
+* https://github.com/Cvolton/miscbugfixes-geode/releases/latest/download/cvolton.misc_bugfixes.geode
+* https://github.com/Weebifying/restartbutton-geode/releases/latest/download/weebify.restartbtn.geode
+* https://github.com/Capeling/Hide-Main-Menu-UI/releases/latest/download/capeling.hide_main_menu_ui.geode
+* https://github.com/cgytrus/SmoothParticles/releases/latest/download/cgytrus.smooth-particles.geode
+* https://github.com/EclipseMenu/EclipseMenu/releases/download/v1.0.0-beta.3/eclipse.eclipse-menu.geode
+* https://api.geode-sdk.org/v1/mods/hiimjustin000.more_icons/versions/latest/download
+* https://raw.githubusercontent.com/user95401/GemetryTrash/main/data/mods/user95401.mainlevelseditor.geode
+5. Place the required mods to the Geode mods folder.
+6. Start the game.
+
+If you did it correctly, congratulations! You can now enjoy the new stuff!
